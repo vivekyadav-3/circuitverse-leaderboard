@@ -1,9 +1,9 @@
 {
   "period": "year",
-  "updatedAt": 1795931596334,
-  "lastFetchedAt": 1795931596334,
-  "startDate": "2025-11-29",
-  "endDate": "2026-11-29",
+  "updatedAt": 1796020220177,
+  "lastFetchedAt": 1796020220177,
+  "startDate": "2025-11-30",
+  "endDate": "2026-11-30",
   "entries": [
     {
       "username": "naman79820",
@@ -43396,8 +43396,12 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
       "role": "Contributor",
-      "total_points": 389,
+      "total_points": 394,
       "activity_breakdown": {
+        "PR opened": {
+          "count": 37,
+          "points": 185
+        },
         "Issue opened": {
           "count": 17,
           "points": 34
@@ -43410,10 +43414,6 @@
           "count": 15,
           "points": 15
         },
-        "PR opened": {
-          "count": 36,
-          "points": 180
-        },
         "PR merged": {
           "count": 13,
           "points": 130
@@ -43424,6 +43424,11 @@
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-11-29",
+          "count": 1,
+          "points": 5
+        },
         {
           "date": "2026-11-28",
           "count": 3,
@@ -43656,6 +43661,13 @@
         }
       ],
       "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-29T12:39:30Z",
+          "title": "Skip development seeds in production (#8341)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8350",
+          "points": 5
+        },
         {
           "type": "Issue opened",
           "occured_at": "2026-11-28T12:34:18Z",
@@ -78667,6 +78679,35 @@
       ]
     },
     {
+      "username": "Audiki",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/202402238?v=4",
+      "role": "Contributor",
+      "total_points": 15,
+      "activity_breakdown": {
+        "Review submitted": {
+          "count": 1,
+          "points": 15
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-11-29",
+          "count": 1,
+          "points": 15
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-11-29T19:40:39Z",
+          "title": "Review on CircuitVerse#8350",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8350#pullrequestreview-6104464710",
+          "points": 15
+        }
+      ]
+    },
+    {
       "username": "knowprasad",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/144908638?v=4",
@@ -86541,6 +86582,74 @@
       ]
     },
     {
+      "username": "sujal-thakur01",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/161142634?v=4",
+      "role": "Contributor",
+      "total_points": 5,
+      "activity_breakdown": {
+        "Issue closed": {
+          "count": 1,
+          "points": 1
+        },
+        "PR opened": {
+          "count": 1,
+          "points": 2
+        },
+        "Issue opened": {
+          "count": 2,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-11-29",
+          "count": 1,
+          "points": 1
+        },
+        {
+          "date": "2026-01-02",
+          "count": 1,
+          "points": 1
+        },
+        {
+          "date": "2025-12-30",
+          "count": 2,
+          "points": 3
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-29T13:02:01Z",
+          "title": "Closed issue in CircuitVerse",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2025-12-30T17:21:37Z",
+          "title": "Docs - clarify Node.js version, Redis/PostgreSQL startup, and RSA key requirement",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/6530",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2025-12-30T10:40:27Z",
+          "title": "Improve macOS local setup documentation (Node.js, Redis, PostgreSQL, RSA keys)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/6527",
+          "points": 1
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-01-02T18:38:19Z",
+          "title": "macOS local setup docs miss Redis/PostgreSQL startup and RSA key requirement",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/6548",
+          "points": 1
+        }
+      ]
+    },
+    {
       "username": "rohit-h11",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/255657273?v=4",
@@ -90023,58 +90132,6 @@
           "title": "docs - fix markdown formatting and links in README",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/6324",
           "points": 2
-        }
-      ]
-    },
-    {
-      "username": "sujal-thakur01",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/161142634?v=4",
-      "role": "Contributor",
-      "total_points": 4,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 1,
-          "points": 2
-        },
-        "Issue opened": {
-          "count": 2,
-          "points": 2
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-01-02",
-          "count": 1,
-          "points": 1
-        },
-        {
-          "date": "2025-12-30",
-          "count": 2,
-          "points": 3
-        }
-      ],
-      "raw_activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2025-12-30T17:21:37Z",
-          "title": "Docs - clarify Node.js version, Redis/PostgreSQL startup, and RSA key requirement",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/6530",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2025-12-30T10:40:27Z",
-          "title": "Improve macOS local setup documentation (Node.js, Redis, PostgreSQL, RSA keys)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/6527",
-          "points": 1
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-01-02T18:38:19Z",
-          "title": "macOS local setup docs miss Redis/PostgreSQL startup and RSA key requirement",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/6548",
-          "points": 1
         }
       ]
     },
