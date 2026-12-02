@@ -1,9 +1,9 @@
 {
   "period": "year",
-  "updatedAt": 1796135669499,
-  "lastFetchedAt": 1796135669499,
-  "startDate": "2025-12-01",
-  "endDate": "2026-12-01",
+  "updatedAt": 1796242876936,
+  "lastFetchedAt": 1796242876936,
+  "startDate": "2025-12-02",
+  "endDate": "2026-12-02",
   "entries": [
     {
       "username": "naman79820",
@@ -46052,23 +46052,23 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
       "role": "Contributor",
-      "total_points": 368,
+      "total_points": 376,
       "activity_breakdown": {
         "PR opened": {
-          "count": 38,
-          "points": 163
+          "count": 39,
+          "points": 168
         },
         "Issue opened": {
-          "count": 31,
-          "points": 56
+          "count": 32,
+          "points": 58
+        },
+        "Issue labeled": {
+          "count": 20,
+          "points": 20
         },
         "Issue closed": {
           "count": 9,
           "points": 9
-        },
-        "Issue labeled": {
-          "count": 19,
-          "points": 19
         },
         "PR merged": {
           "count": 12,
@@ -46080,6 +46080,11 @@
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-02",
+          "count": 3,
+          "points": 8
+        },
         {
           "date": "2026-12-01",
           "count": 5,
@@ -46344,10 +46349,24 @@
       "raw_activities": [
         {
           "type": "PR opened",
+          "occured_at": "2026-12-02T14:02:48Z",
+          "title": "perf(v1) - avoid rebinding properties panel listeners on idle frames",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1616",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
           "occured_at": "2026-12-01T07:23:27Z",
           "title": "fix(themer) - clear stale CSS variables on theme switch",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1612",
           "points": 5
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-02T13:51:57Z",
+          "title": "perf(v1) - avoid rebinding PropertiesPanel jQuery listeners on every animation frame",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1615",
+          "points": 2
         },
         {
           "type": "Issue opened",
@@ -46362,6 +46381,13 @@
           "title": "🐞 Bug - Switching themes leaves stale CSS custom properties on documentElement",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1611",
           "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-02T13:51:59Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
         },
         {
           "type": "Issue closed",
@@ -55411,8 +55437,16 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/142201449?v=4",
       "role": "Contributor",
-      "total_points": 159,
+      "total_points": 162,
       "activity_breakdown": {
+        "Issue opened": {
+          "count": 11,
+          "points": 22
+        },
+        "Issue labeled": {
+          "count": 15,
+          "points": 15
+        },
         "PR merged": {
           "count": 8,
           "points": 80
@@ -55420,17 +55454,14 @@
         "PR opened": {
           "count": 9,
           "points": 45
-        },
-        "Issue opened": {
-          "count": 10,
-          "points": 20
-        },
-        "Issue labeled": {
-          "count": 14,
-          "points": 14
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-02",
+          "count": 2,
+          "points": 3
+        },
         {
           "date": "2026-11-26",
           "count": 1,
@@ -55493,6 +55524,20 @@
         }
       ],
       "raw_activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-02T20:01:02Z",
+          "title": "🐞 Bug - 32-bit ALU AND/OR produces negative values and breaks Output rendering",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1620",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-02T20:01:04Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        },
         {
           "type": "PR merged",
           "occured_at": "2026-11-26T12:46:53Z",
@@ -69941,7 +69986,7 @@
         {
           "type": "PR opened",
           "occured_at": "2026-12-01T14:02:49Z",
-          "title": "Fix/testbench output sync zero outputs",
+          "title": "fix(testbench) - sync outputs for groups with zero outputs",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1613",
           "points": 5
         },
@@ -82308,6 +82353,110 @@
       ]
     },
     {
+      "username": "rehanxt5",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/229279729?v=4",
+      "role": "Contributor",
+      "total_points": 10,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 5
+        },
+        "Issue opened": {
+          "count": 2,
+          "points": 4
+        },
+        "Issue labeled": {
+          "count": 1,
+          "points": 1
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-02",
+          "count": 2,
+          "points": 7
+        },
+        {
+          "date": "2026-09-18",
+          "count": 2,
+          "points": 3
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-02T17:13:48Z",
+          "title": "fix - guard switchCircuit and changeCircuitName against unknown circuit ids",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1618",
+          "points": 5
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-02T17:13:03Z",
+          "title": "🐞 Bug - switchCircuit() and changeCircuitName() throw TypeError on an unknown circuit id",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1617",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-09-18T17:38:58Z",
+          "title": "🐞 Bug - Canonical validator accepts the same port referenced by two different nets",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1314",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-09-18T17:38:59Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        }
+      ]
+    },
+    {
+      "username": "NitinMishra2409",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/168967379?v=4",
+      "role": "Contributor",
+      "total_points": 10,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 2,
+          "points": 10
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-01",
+          "count": 1,
+          "points": 5
+        },
+        {
+          "date": "2026-11-23",
+          "count": 1,
+          "points": 5
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-01T16:37:22Z",
+          "title": "fix - add missing Avo controller for comment threads (#8347)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8404",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-23T09:46:28Z",
+          "title": "fix - default production log level to info via RAILS_LOG_LEVEL (#7898)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8224",
+          "points": 5
+        }
+      ]
+    },
+    {
       "username": "Raunakxdev",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/293795032?v=4",
@@ -87380,6 +87529,35 @@
       ]
     },
     {
+      "username": "lovevarshney2007",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/232798887?v=4",
+      "role": "Contributor",
+      "total_points": 5,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 5
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-02",
+          "count": 1,
+          "points": 5
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-02T17:56:50Z",
+          "title": "fix(simulator) - fix nullish coalescing precedence in DeleteCircuit.vue",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1619",
+          "points": 5
+        }
+      ]
+    },
+    {
       "username": "sujal-thakur01",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/161142634?v=4",
@@ -87559,35 +87737,6 @@
           "occured_at": "2026-11-25T21:18:47Z",
           "title": "fix - keep the minimap inside the window (#1160)",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1594",
-          "points": 5
-        }
-      ]
-    },
-    {
-      "username": "NitinMishra2409",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/168967379?v=4",
-      "role": "Contributor",
-      "total_points": 5,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 1,
-          "points": 5
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-11-23",
-          "count": 1,
-          "points": 5
-        }
-      ],
-      "raw_activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-23T09:46:28Z",
-          "title": "fix - default production log level to info via RAILS_LOG_LEVEL (#7898)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8224",
           "points": 5
         }
       ]
@@ -91281,46 +91430,6 @@
           "title": "Project wont load",
           "link": "https://github.com/CircuitVerse/CircuitVerse/issues/7261",
           "points": 2
-        }
-      ]
-    },
-    {
-      "username": "rehanxt5",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/229279729?v=4",
-      "role": "Contributor",
-      "total_points": 3,
-      "activity_breakdown": {
-        "Issue opened": {
-          "count": 1,
-          "points": 2
-        },
-        "Issue labeled": {
-          "count": 1,
-          "points": 1
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-09-18",
-          "count": 2,
-          "points": 3
-        }
-      ],
-      "raw_activities": [
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-09-18T17:38:58Z",
-          "title": "🐞 Bug - Canonical validator accepts the same port referenced by two different nets",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1314",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-09-18T17:38:59Z",
-          "title": "Labeled issue in cv-frontend-vue",
-          "link": null,
-          "points": 1
         }
       ]
     },
