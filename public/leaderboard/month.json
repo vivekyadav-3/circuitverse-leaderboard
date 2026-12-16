@@ -1,8 +1,8 @@
 {
   "period": "month",
-  "updatedAt": 1797359667042,
-  "startDate": "2026-11-15",
-  "endDate": "2026-12-15",
+  "updatedAt": 1797419415225,
+  "startDate": "2026-11-16",
+  "endDate": "2026-12-16",
   "entries": [
     {
       "username": "Me-Priyank",
@@ -12443,11 +12443,11 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
       "role": "Contributor",
-      "total_points": 177,
+      "total_points": 182,
       "activity_breakdown": {
         "PR opened": {
-          "count": 12,
-          "points": 60
+          "count": 13,
+          "points": 65
         },
         "Issue opened": {
           "count": 14,
@@ -12468,14 +12468,14 @@
       },
       "daily_activity": [
         {
-          "date": "2026-12-14",
+          "date": "2026-12-15",
           "count": 3,
           "points": 8
         },
         {
-          "date": "2026-12-15",
-          "count": 2,
-          "points": 3
+          "date": "2026-12-14",
+          "count": 3,
+          "points": 8
         },
         {
           "date": "2026-12-13",
@@ -12576,9 +12576,9 @@
       "raw_activities": [
         {
           "type": "PR opened",
-          "occured_at": "2026-12-14T18:14:43Z",
-          "title": "fix(simulator) - remove rejected subcircuit from scope on cyclic paste",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1677",
+          "occured_at": "2026-12-15T20:12:56Z",
+          "title": "fix - destroy featured circuit when its project is deleted (#8502)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8505",
           "points": 5
         },
         {
@@ -12587,6 +12587,13 @@
           "title": "🐞 Bug - Deleting a featured project returns a 500 (InvalidForeignKey on featured_circuits)",
           "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8502",
           "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-14T18:14:43Z",
+          "title": "fix(simulator) - remove rejected subcircuit from scope on cyclic paste",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1677",
+          "points": 5
         },
         {
           "type": "Issue opened",
@@ -13614,9 +13621,9 @@
       "activities": [
         {
           "type": "PR opened",
-          "occured_at": "2026-12-14T18:14:43Z",
-          "title": "fix(simulator) - remove rejected subcircuit from scope on cyclic paste",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1677",
+          "occured_at": "2026-12-15T20:12:56Z",
+          "title": "fix - destroy featured circuit when its project is deleted (#8502)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8505",
           "points": 5
         },
         {
@@ -13625,6 +13632,13 @@
           "title": "🐞 Bug - Deleting a featured project returns a 500 (InvalidForeignKey on featured_circuits)",
           "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8502",
           "points": 2
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-14T18:14:43Z",
+          "title": "fix(simulator) - remove rejected subcircuit from scope on cyclic paste",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1677",
+          "points": 5
         },
         {
           "type": "Issue opened",
@@ -13954,13 +13968,6 @@
           "title": "🐞 Bug bundler-audit fails on master - new advisories for puma, sanitize, omniauth and msgpack",
           "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8196",
           "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-18T18:34:08Z",
-          "title": "Labeled issue in CircuitVerse",
-          "link": null,
-          "points": 1
         }
       ]
     },
@@ -30411,272 +30418,35 @@
       ]
     },
     {
-      "username": "Princess0407",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/109491718?v=4",
-      "role": "Contributor",
-      "total_points": 30,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 3,
-          "points": 15
-        },
-        "Issue opened": {
-          "count": 4,
-          "points": 8
-        },
-        "Issue closed": {
-          "count": 3,
-          "points": 3
-        },
-        "Issue labeled": {
-          "count": 4,
-          "points": 4
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-11-17",
-          "count": 9,
-          "points": 19
-        },
-        {
-          "date": "2026-11-16",
-          "count": 4,
-          "points": 9
-        },
-        {
-          "date": "2026-11-15",
-          "count": 1,
-          "points": 2
-        }
-      ],
-      "raw_activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-17T13:57:48Z",
-          "title": "fix - guard projectSavedSet with revision counter to prevent race cond…",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1548",
-          "points": 5
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-17T09:53:58Z",
-          "title": "fix - move projectSavedSet into fetch success branch and handle catch …",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1545",
-          "points": 5
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-17T10:25:16Z",
-          "title": "🐞 Bug - edit during in-flight save can silently discard unsaved-changes warnin",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1546",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-17T07:42:15Z",
-          "title": "🐞 Bug - projectSavedSet called before fetch completes, masking save failures and unsaved changes warning",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1544",
-          "points": 2
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-17T07:25:54Z",
-          "title": "Closed issue in CircuitVerse",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-17T07:20:56Z",
-          "title": "Closed issue in CircuitVerse",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-17T10:25:17Z",
-          "title": "Labeled issue in cv-frontend-vue",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-17T07:42:17Z",
-          "title": "Labeled issue in cv-frontend-vue",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-17T07:42:16Z",
-          "title": "Labeled issue in cv-frontend-vue",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-16T06:48:09Z",
-          "title": "fix(simulator) - mark project saved only after confirmed AJAX response",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8188",
-          "points": 5
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-16T06:16:45Z",
-          "title": "🐞 Bug - failed save silently marks project as saved, suppressing unsaved changes warning on navigation",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8187",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-16T06:16:46Z",
-          "title": "Labeled issue in CircuitVerse",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-16T05:38:29Z",
-          "title": "Closed issue in CircuitVerse",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-15T20:29:14Z",
-          "title": "Security - Upgrade Rails 8.1.3.1 → 8.1.4.1 (High severity advisories)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8186",
-          "points": 2
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-17T13:57:48Z",
-          "title": "fix - guard projectSavedSet with revision counter to prevent race cond…",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1548",
-          "points": 5
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-17T09:53:58Z",
-          "title": "fix - move projectSavedSet into fetch success branch and handle catch …",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1545",
-          "points": 5
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-17T10:25:16Z",
-          "title": "🐞 Bug - edit during in-flight save can silently discard unsaved-changes warnin",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1546",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-17T07:42:15Z",
-          "title": "🐞 Bug - projectSavedSet called before fetch completes, masking save failures and unsaved changes warning",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1544",
-          "points": 2
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-17T07:25:54Z",
-          "title": "Closed issue in CircuitVerse",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-17T07:20:56Z",
-          "title": "Closed issue in CircuitVerse",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-17T10:25:17Z",
-          "title": "Labeled issue in cv-frontend-vue",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-17T07:42:17Z",
-          "title": "Labeled issue in cv-frontend-vue",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-17T07:42:16Z",
-          "title": "Labeled issue in cv-frontend-vue",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-11-16T06:48:09Z",
-          "title": "fix(simulator) - mark project saved only after confirmed AJAX response",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8188",
-          "points": 5
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-16T06:16:45Z",
-          "title": "🐞 Bug - failed save silently marks project as saved, suppressing unsaved changes warning on navigation",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8187",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-11-16T06:16:46Z",
-          "title": "Labeled issue in CircuitVerse",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-11-16T05:38:29Z",
-          "title": "Closed issue in CircuitVerse",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-11-15T20:29:14Z",
-          "title": "Security - Upgrade Rails 8.1.3.1 → 8.1.4.1 (High severity advisories)",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8186",
-          "points": 2
-        }
-      ]
-    },
-    {
       "username": "d4-dhiraj",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/211018717?v=4",
       "role": "Contributor",
-      "total_points": 24,
+      "total_points": 28,
       "activity_breakdown": {
+        "Issue opened": {
+          "count": 5,
+          "points": 10
+        },
+        "Issue labeled": {
+          "count": 7,
+          "points": 7
+        },
         "PR opened": {
           "count": 2,
           "points": 10
         },
-        "Issue opened": {
-          "count": 4,
-          "points": 8
-        },
         "Issue closed": {
           "count": 1,
           "points": 1
-        },
-        "Issue labeled": {
-          "count": 5,
-          "points": 5
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-15",
+          "count": 3,
+          "points": 4
+        },
         {
           "date": "2026-12-14",
           "count": 8,
@@ -30689,6 +30459,27 @@
         }
       ],
       "raw_activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-15T19:54:34Z",
+          "title": "🐞 Bug - editing numeric properties like Bit Width in properties panel breaks typing or shows alerts",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1684",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-15T19:54:36Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-15T19:54:35Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        },
         {
           "type": "PR opened",
           "occured_at": "2026-12-14T20:17:15Z",
@@ -30775,6 +30566,27 @@
         }
       ],
       "activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-15T19:54:34Z",
+          "title": "🐞 Bug - editing numeric properties like Bit Width in properties panel breaks typing or shows alerts",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1684",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-15T19:54:36Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-15T19:54:35Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        },
         {
           "type": "PR opened",
           "occured_at": "2026-12-14T20:17:15Z",
@@ -31039,6 +30851,203 @@
           "title": "fix - preserve downstream layout after feedback loops",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1549",
           "points": 5
+        }
+      ]
+    },
+    {
+      "username": "Princess0407",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/109491718?v=4",
+      "role": "Contributor",
+      "total_points": 19,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 2,
+          "points": 10
+        },
+        "Issue opened": {
+          "count": 2,
+          "points": 4
+        },
+        "Issue closed": {
+          "count": 2,
+          "points": 2
+        },
+        "Issue labeled": {
+          "count": 3,
+          "points": 3
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-11-17",
+          "count": 9,
+          "points": 19
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-17T13:57:48Z",
+          "title": "fix - guard projectSavedSet with revision counter to prevent race cond…",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1548",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-17T09:53:58Z",
+          "title": "fix - move projectSavedSet into fetch success branch and handle catch …",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1545",
+          "points": 5
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-17T10:25:16Z",
+          "title": "🐞 Bug - edit during in-flight save can silently discard unsaved-changes warnin",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1546",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-17T07:42:15Z",
+          "title": "🐞 Bug - projectSavedSet called before fetch completes, masking save failures and unsaved changes warning",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1544",
+          "points": 2
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-17T07:25:54Z",
+          "title": "Closed issue in CircuitVerse",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-17T07:20:56Z",
+          "title": "Closed issue in CircuitVerse",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-17T10:25:17Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-17T07:42:17Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-17T07:42:16Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-16T06:48:09Z",
+          "title": "fix(simulator) - mark project saved only after confirmed AJAX response",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8188",
+          "points": 5
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-16T06:16:45Z",
+          "title": "🐞 Bug - failed save silently marks project as saved, suppressing unsaved changes warning on navigation",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8187",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-16T06:16:46Z",
+          "title": "Labeled issue in CircuitVerse",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-16T05:38:29Z",
+          "title": "Closed issue in CircuitVerse",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-15T20:29:14Z",
+          "title": "Security - Upgrade Rails 8.1.3.1 → 8.1.4.1 (High severity advisories)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8186",
+          "points": 2
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-17T13:57:48Z",
+          "title": "fix - guard projectSavedSet with revision counter to prevent race cond…",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1548",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-11-17T09:53:58Z",
+          "title": "fix - move projectSavedSet into fetch success branch and handle catch …",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1545",
+          "points": 5
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-17T10:25:16Z",
+          "title": "🐞 Bug - edit during in-flight save can silently discard unsaved-changes warnin",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1546",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-11-17T07:42:15Z",
+          "title": "🐞 Bug - projectSavedSet called before fetch completes, masking save failures and unsaved changes warning",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1544",
+          "points": 2
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-17T07:25:54Z",
+          "title": "Closed issue in CircuitVerse",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-11-17T07:20:56Z",
+          "title": "Closed issue in CircuitVerse",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-17T10:25:17Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-17T07:42:17Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-11-17T07:42:16Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
         }
       ]
     },
@@ -31873,6 +31882,63 @@
           "title": "Closed issue in cv-frontend-vue",
           "link": null,
           "points": 1
+        }
+      ]
+    },
+    {
+      "username": "SAMEERARIF43",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/230652396?v=4",
+      "role": "Contributor",
+      "total_points": 10,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 2,
+          "points": 10
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-15",
+          "count": 1,
+          "points": 5
+        },
+        {
+          "date": "2026-12-14",
+          "count": 1,
+          "points": 5
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-15T18:47:39Z",
+          "title": "fix - handle missing notification resources (#8501)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8503",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-14T12:03:40Z",
+          "title": "docs - document raw HTML shortcode",
+          "link": "https://github.com/CircuitVerse/Blog/pull/281",
+          "points": 5
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-15T18:47:39Z",
+          "title": "fix - handle missing notification resources (#8501)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8503",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-14T12:03:40Z",
+          "title": "docs - document raw HTML shortcode",
+          "link": "https://github.com/CircuitVerse/Blog/pull/281",
+          "points": 5
         }
       ]
     },
@@ -32996,6 +33062,212 @@
       ]
     },
     {
+      "username": "YashKumar-404",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/192852439?v=4",
+      "role": "Contributor",
+      "total_points": 5,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 5
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-15",
+          "count": 1,
+          "points": 5
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-15T20:27:40Z",
+          "title": "fix - restore bitwise operations on three-valued vectors",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8506",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-10-20T09:06:52Z",
+          "title": "fix - remove unnecessary params.permit in switch_locale to fix performance regression (#8059)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8066",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-10-14T16:41:25Z",
+          "title": "fix - report save failure when project name is invalid",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8030",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-10-12T14:47:32Z",
+          "title": "fix - validate assignment deadline before saving (#8005)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8009",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-10-10T16:39:57Z",
+          "title": "fix - reuse one SES client across mail deliveries (#7994)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8004",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-10-05T14:19:29Z",
+          "title": "fix - retry on statement timeouts and drop duplicate deadline jobs (#7976)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7980",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-10-04T18:43:10Z",
+          "title": "fix - batch star lookups in project serializer to avoid N+1 (#7968)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7977",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-10-03T17:59:42Z",
+          "title": "fix - batch star lookups in project serializer to avoid N+1 (#7968)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7969",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-10-03T04:08:46Z",
+          "title": "refactor - replace bootstrap-input-spinner with the native number stepper",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7966",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-10-02T16:34:54Z",
+          "title": "perf - cache circuit data to stop statement_timeout on repeated reads (#7927)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7962",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-10-02T15:01:42Z",
+          "title": "fix - authenticate before authorization in CollaborationsController (#7959)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7961",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-10-02T12:17:48Z",
+          "title": "fix(auth) - fetch GitHub profile and emails in parallel on OAuth login (#7875)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7960",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-10-02T11:58:43Z",
+          "title": "fix(greetings) - make the welcome workflow work on fork PRs (#7029)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7958",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-10-02T11:38:39Z",
+          "title": "chore - standardize on a single pinned package manager (#7901)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7957",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-10-01T22:00:59Z",
+          "title": "fix - install yarn in production runtime image, skip runtime JS build",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7955",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-10-01T21:49:37Z",
+          "title": "fix - modernize production logging, security, and observability",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7954",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-10-01T19:01:58Z",
+          "title": "fix - exclude Puma Errno - - EBADF client-disconnect race from Sentry (#7943)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7952",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-09-30T11:36:39Z",
+          "title": "fix - authenticate before authorization in GroupMembersController (#7816)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7950",
+          "points": 5
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-09-03T12:39:07Z",
+          "title": "Closed issue in CircuitVerse",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-09-02T02:06:37Z",
+          "title": "fix - prevent ArgumentError from invalid search page param (#7830)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7834",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-08-28T23:12:15Z",
+          "title": "Fix footer link cursor extending into empty space beside the text",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7821",
+          "points": 5
+        },
+        {
+          "type": "PR merged",
+          "occured_at": "2026-08-23T15:52:39Z",
+          "title": "fix - remove stray Zone.Identifier blocking Windows checkout",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7807",
+          "points": 10
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-08-22T06:25:04Z",
+          "title": "fix - remove stray Zone.Identifier blocking Windows checkout",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/7807",
+          "points": 5
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-08-22T10:00:04Z",
+          "title": "Closed issue in CircuitVerse",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-08-22T06:26:03Z",
+          "title": "Closed issue in CircuitVerse",
+          "link": null,
+          "points": 1
+        }
+      ],
+      "activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-15T20:27:40Z",
+          "title": "fix - restore bitwise operations on three-valued vectors",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8506",
+          "points": 5
+        }
+      ]
+    },
+    {
       "username": "cynicalmindset",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/166590584?v=4",
@@ -33277,44 +33549,6 @@
           "occured_at": "2026-12-14T23:07:39Z",
           "title": "Update README.md",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8496",
-          "points": 5
-        }
-      ]
-    },
-    {
-      "username": "SAMEERARIF43",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/230652396?v=4",
-      "role": "Contributor",
-      "total_points": 5,
-      "activity_breakdown": {
-        "PR opened": {
-          "count": 1,
-          "points": 5
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-12-14",
-          "count": 1,
-          "points": 5
-        }
-      ],
-      "raw_activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-14T12:03:40Z",
-          "title": "docs - document raw HTML shortcode",
-          "link": "https://github.com/CircuitVerse/Blog/pull/281",
-          "points": 5
-        }
-      ],
-      "activities": [
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-14T12:03:40Z",
-          "title": "docs - document raw HTML shortcode",
-          "link": "https://github.com/CircuitVerse/Blog/pull/281",
           "points": 5
         }
       ]
