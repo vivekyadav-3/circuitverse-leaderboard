@@ -1,20 +1,20 @@
 {
   "period": "year",
-  "updatedAt": 1797419415190,
-  "lastFetchedAt": 1797419415190,
-  "startDate": "2025-12-16",
-  "endDate": "2026-12-16",
+  "updatedAt": 1797483034109,
+  "lastFetchedAt": 1797483034109,
+  "startDate": "2025-12-17",
+  "endDate": "2026-12-17",
   "entries": [
     {
       "username": "naman79820",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/159947791?u=c48301089f863779d54d2227553923ff284ac6a4&v=4",
       "role": "Contributor",
-      "total_points": 2499,
+      "total_points": 2529,
       "activity_breakdown": {
         "Review submitted": {
-          "count": 71,
-          "points": 603
+          "count": 73,
+          "points": 633
         },
         "Issue closed": {
           "count": 399,
@@ -42,6 +42,11 @@
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-16",
+          "count": 2,
+          "points": 30
+        },
         {
           "date": "2026-12-11",
           "count": 2,
@@ -874,6 +879,20 @@
         }
       ],
       "raw_activities": [
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-12-16T21:18:10Z",
+          "title": "Review on CircuitVerse#8458",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8458#pullrequestreview-6380589589",
+          "points": 15
+        },
+        {
+          "type": "Review submitted",
+          "occured_at": "2026-12-16T21:29:41Z",
+          "title": "Review on cv-frontend-vue#1682",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1682#pullrequestreview-6380757737",
+          "points": 15
+        },
         {
           "type": "Review submitted",
           "occured_at": "2026-12-11T23:14:42Z",
@@ -74636,6 +74655,167 @@
       ]
     },
     {
+      "username": "d4-dhiraj",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/211018717?v=4",
+      "role": "Contributor",
+      "total_points": 33,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 3,
+          "points": 15
+        },
+        "Issue opened": {
+          "count": 5,
+          "points": 10
+        },
+        "Issue labeled": {
+          "count": 7,
+          "points": 7
+        },
+        "Issue closed": {
+          "count": 1,
+          "points": 1
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-16",
+          "count": 1,
+          "points": 5
+        },
+        {
+          "date": "2026-12-15",
+          "count": 3,
+          "points": 4
+        },
+        {
+          "date": "2026-12-14",
+          "count": 8,
+          "points": 18
+        },
+        {
+          "date": "2026-12-13",
+          "count": 4,
+          "points": 6
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-16T15:53:18Z",
+          "title": "fix(properties-panel) - prevent numeric inputs from breaking while typing (#1684)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1685",
+          "points": 5
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-15T19:54:34Z",
+          "title": "🐞 Bug - editing numeric properties like Bit Width in properties panel breaks typing or shows alerts",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1684",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-15T19:54:36Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-15T19:54:35Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-14T20:17:15Z",
+          "title": "fix(properties-panel) - show subcircuit properties in Edit Layout (#1665)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1679",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-14T07:35:29Z",
+          "title": "feat - add hover effect to quick toolbar buttons (#1664)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1669",
+          "points": 5
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-14T05:05:22Z",
+          "title": "🐞 Bug - Label Direction is overridden when Orientation is changed",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1667",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-14T04:55:22Z",
+          "title": "🐞 Bug - Label Direction is overridden when Orientation is changed",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8485",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-13T11:34:35Z",
+          "title": "🐞 Bug - Subcircuit properties panel missing in Edit Layout and broken after Cancel (v0 and v1)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1665",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-13T10:47:34Z",
+          "title": "Feature - Add hover effect to quick toolbar buttons",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1664",
+          "points": 2
+        },
+        {
+          "type": "Issue closed",
+          "occured_at": "2026-12-14T04:56:58Z",
+          "title": "Closed issue in CircuitVerse",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-14T04:55:24Z",
+          "title": "Labeled issue in CircuitVerse",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-14T04:55:23Z",
+          "title": "Labeled issue in CircuitVerse",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-14T05:05:23Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-13T11:34:36Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-13T10:47:35Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        }
+      ]
+    },
+    {
       "username": "hanshu922",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/281227202?v=4",
@@ -75899,155 +76079,6 @@
           "type": "Issue labeled",
           "occured_at": "2026-10-12T18:27:05Z",
           "title": "Labeled issue in CircuitVerse",
-          "link": null,
-          "points": 1
-        }
-      ]
-    },
-    {
-      "username": "d4-dhiraj",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/211018717?v=4",
-      "role": "Contributor",
-      "total_points": 28,
-      "activity_breakdown": {
-        "Issue opened": {
-          "count": 5,
-          "points": 10
-        },
-        "Issue labeled": {
-          "count": 7,
-          "points": 7
-        },
-        "PR opened": {
-          "count": 2,
-          "points": 10
-        },
-        "Issue closed": {
-          "count": 1,
-          "points": 1
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-12-15",
-          "count": 3,
-          "points": 4
-        },
-        {
-          "date": "2026-12-14",
-          "count": 8,
-          "points": 18
-        },
-        {
-          "date": "2026-12-13",
-          "count": 4,
-          "points": 6
-        }
-      ],
-      "raw_activities": [
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-15T19:54:34Z",
-          "title": "🐞 Bug - editing numeric properties like Bit Width in properties panel breaks typing or shows alerts",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1684",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-15T19:54:36Z",
-          "title": "Labeled issue in cv-frontend-vue",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-15T19:54:35Z",
-          "title": "Labeled issue in cv-frontend-vue",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-14T20:17:15Z",
-          "title": "fix(properties-panel) - show subcircuit properties in Edit Layout (#1665)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1679",
-          "points": 5
-        },
-        {
-          "type": "PR opened",
-          "occured_at": "2026-12-14T07:35:29Z",
-          "title": "feat - add hover effect to quick toolbar buttons (#1664)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1669",
-          "points": 5
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-14T05:05:22Z",
-          "title": "🐞 Bug - Label Direction is overridden when Orientation is changed",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1667",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-14T04:55:22Z",
-          "title": "🐞 Bug - Label Direction is overridden when Orientation is changed",
-          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8485",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-13T11:34:35Z",
-          "title": "🐞 Bug - Subcircuit properties panel missing in Edit Layout and broken after Cancel (v0 and v1)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1665",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-13T10:47:34Z",
-          "title": "Feature - Add hover effect to quick toolbar buttons",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1664",
-          "points": 2
-        },
-        {
-          "type": "Issue closed",
-          "occured_at": "2026-12-14T04:56:58Z",
-          "title": "Closed issue in CircuitVerse",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-14T04:55:24Z",
-          "title": "Labeled issue in CircuitVerse",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-14T04:55:23Z",
-          "title": "Labeled issue in CircuitVerse",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-14T05:05:23Z",
-          "title": "Labeled issue in cv-frontend-vue",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-13T11:34:36Z",
-          "title": "Labeled issue in cv-frontend-vue",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-13T10:47:35Z",
-          "title": "Labeled issue in cv-frontend-vue",
           "link": null,
           "points": 1
         }
@@ -82083,6 +82114,71 @@
           "occured_at": "2025-03-09T23:45:06Z",
           "title": "Feature - Support CSV Upload for Adding Mentors and Members",
           "link": "https://github.com/CircuitVerse/CircuitVerse/issues/5544",
+          "points": 1
+        }
+      ]
+    },
+    {
+      "username": "abhinab-choudhury",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/132006996?v=4",
+      "role": "Contributor",
+      "total_points": 14,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 2,
+          "points": 10
+        },
+        "Issue opened": {
+          "count": 1,
+          "points": 2
+        },
+        "Issue labeled": {
+          "count": 2,
+          "points": 2
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-16",
+          "count": 5,
+          "points": 14
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-16T16:54:20Z",
+          "title": "fix - stop leaking admin emails in user serializer (#8510)",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8511",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-16T14:51:40Z",
+          "title": "fix - add fallback UI for missing or invalid project images (#570)",
+          "link": "https://github.com/CircuitVerse/mobile-app/pull/687",
+          "points": 5
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-16T16:25:14Z",
+          "title": "🐞 Bug - Admin users' email and personal details leak to any authenticated user via UserSerializer",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8510",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-16T16:25:17Z",
+          "title": "Labeled issue in CircuitVerse",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-16T16:25:16Z",
+          "title": "Labeled issue in CircuitVerse",
+          "link": null,
           "points": 1
         }
       ]
@@ -89429,6 +89525,35 @@
           "title": "UX/Enhancement - Improve Project Name input - add maxlength and update label",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/712",
           "points": 1
+        }
+      ]
+    },
+    {
+      "username": "manojsaipradyumnabommakanti8-blip",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/289745352?v=4",
+      "role": "Contributor",
+      "total_points": 5,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 5
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-16",
+          "count": 1,
+          "points": 5
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-16T18:07:09Z",
+          "title": "fix - remove duplicate generateVerilog in ConstantVal (#1683)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1686",
+          "points": 5
         }
       ]
     },
