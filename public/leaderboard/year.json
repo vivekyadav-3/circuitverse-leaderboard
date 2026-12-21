@@ -1,9 +1,9 @@
 {
   "period": "year",
-  "updatedAt": 1797738721506,
-  "lastFetchedAt": 1797738721506,
-  "startDate": "2025-12-20",
-  "endDate": "2026-12-20",
+  "updatedAt": 1797826402258,
+  "lastFetchedAt": 1797826402258,
+  "startDate": "2025-12-21",
+  "endDate": "2026-12-21",
   "entries": [
     {
       "username": "naman79820",
@@ -40084,19 +40084,19 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/175052103?v=4",
       "role": "Contributor",
-      "total_points": 532,
+      "total_points": 535,
       "activity_breakdown": {
+        "Issue opened": {
+          "count": 31,
+          "points": 62
+        },
+        "Issue labeled": {
+          "count": 41,
+          "points": 41
+        },
         "PR opened": {
           "count": 48,
           "points": 240
-        },
-        "Issue opened": {
-          "count": 30,
-          "points": 60
-        },
-        "Issue labeled": {
-          "count": 40,
-          "points": 40
         },
         "PR merged": {
           "count": 17,
@@ -40112,6 +40112,11 @@
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-20",
+          "count": 2,
+          "points": 3
+        },
         {
           "date": "2026-12-18",
           "count": 4,
@@ -40424,6 +40429,20 @@
         }
       ],
       "raw_activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-20T18:12:03Z",
+          "title": "🐞 Bug - Group members API - setting `mentor - true` returns 500, and `mentor - false` doesn't remove the mentor role",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/issues/8554",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-20T18:12:04Z",
+          "title": "Labeled issue in CircuitVerse",
+          "link": null,
+          "points": 1
+        },
         {
           "type": "PR opened",
           "occured_at": "2026-12-18T18:33:57Z",
@@ -45864,23 +45883,23 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/235941943?v=4",
       "role": "Contributor",
-      "total_points": 415,
+      "total_points": 423,
       "activity_breakdown": {
+        "PR opened": {
+          "count": 42,
+          "points": 183
+        },
+        "Issue opened": {
+          "count": 35,
+          "points": 64
+        },
+        "Issue labeled": {
+          "count": 24,
+          "points": 24
+        },
         "PR merged": {
           "count": 14,
           "points": 140
-        },
-        "PR opened": {
-          "count": 41,
-          "points": 178
-        },
-        "Issue opened": {
-          "count": 34,
-          "points": 62
-        },
-        "Issue labeled": {
-          "count": 23,
-          "points": 23
         },
         "Issue closed": {
           "count": 11,
@@ -45892,6 +45911,11 @@
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-20",
+          "count": 3,
+          "points": 8
+        },
         {
           "date": "2026-12-12",
           "count": 1,
@@ -46184,6 +46208,27 @@
         }
       ],
       "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-20T07:47:03Z",
+          "title": "perf(v1) - use temporary Map for node index lookups during backup",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1702",
+          "points": 5
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-20T07:13:56Z",
+          "title": "🐞 Bug - Repeated linear node lookups slow down circuit backups in large circuits (V1)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1701",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-20T07:13:57Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        },
         {
           "type": "PR merged",
           "occured_at": "2026-12-12T08:48:46Z",
@@ -47963,14 +48008,19 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/223514962?v=4",
       "role": "Contributor",
-      "total_points": 355,
+      "total_points": 370,
       "activity_breakdown": {
         "PR opened": {
-          "count": 71,
-          "points": 355
+          "count": 74,
+          "points": 370
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-20",
+          "count": 3,
+          "points": 15
+        },
         {
           "date": "2026-12-14",
           "count": 3,
@@ -48138,6 +48188,27 @@
         }
       ],
       "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-20T19:45:42Z",
+          "title": "fix(models) - anchor Grade regexes with \\A and \\z to reject multiline input (#8010) 🤖🤖🤖",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8557",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-20T19:45:39Z",
+          "title": "fix(a11y) - associate search tag filter label with visible text input (#6905) 🤖🤖🤖",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8556",
+          "points": 5
+        },
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-20T19:45:33Z",
+          "title": "fix(api) - handle mentor false and render JSON in GroupMembersController#update (#8554) 🤖🤖🤖",
+          "link": "https://github.com/CircuitVerse/CircuitVerse/pull/8555",
+          "points": 5
+        },
         {
           "type": "PR opened",
           "occured_at": "2026-12-14T17:27:49Z",
@@ -53472,8 +53543,12 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/229604335?v=4",
       "role": "Contributor",
-      "total_points": 227,
+      "total_points": 232,
       "activity_breakdown": {
+        "PR opened": {
+          "count": 15,
+          "points": 75
+        },
         "Issue opened": {
           "count": 13,
           "points": 26
@@ -53486,10 +53561,6 @@
           "count": 3,
           "points": 45
         },
-        "PR opened": {
-          "count": 14,
-          "points": 70
-        },
         "PR merged": {
           "count": 7,
           "points": 70
@@ -53500,6 +53571,11 @@
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-20",
+          "count": 1,
+          "points": 5
+        },
         {
           "date": "2026-12-18",
           "count": 2,
@@ -53617,6 +53693,13 @@
         }
       ],
       "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-20T19:30:48Z",
+          "title": "fix(simulator) - preserve live selection reference after copy",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1706",
+          "points": 5
+        },
         {
           "type": "Issue opened",
           "occured_at": "2026-12-18T08:51:57Z",
@@ -72417,15 +72500,15 @@
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/211018717?v=4",
       "role": "Contributor",
-      "total_points": 38,
+      "total_points": 40,
       "activity_breakdown": {
+        "Issue opened": {
+          "count": 6,
+          "points": 12
+        },
         "PR opened": {
           "count": 4,
           "points": 20
-        },
-        "Issue opened": {
-          "count": 5,
-          "points": 10
         },
         "Issue labeled": {
           "count": 7,
@@ -72437,6 +72520,11 @@
         }
       },
       "daily_activity": [
+        {
+          "date": "2026-12-20",
+          "count": 1,
+          "points": 2
+        },
         {
           "date": "2026-12-19",
           "count": 1,
@@ -72464,6 +72552,13 @@
         }
       ],
       "raw_activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-20T16:53:27Z",
+          "title": "perf - Analytics page fetches the same data 20 times (10 cards x 2 requests)",
+          "link": "https://github.com/CircuitVerse/community-dashboard/issues/287",
+          "points": 2
+        },
         {
           "type": "PR opened",
           "occured_at": "2026-12-19T10:05:24Z",
@@ -83047,6 +83142,103 @@
       ]
     },
     {
+      "username": "riyarathi2211",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/196675857?v=4",
+      "role": "Contributor",
+      "total_points": 12,
+      "activity_breakdown": {
+        "Issue opened": {
+          "count": 4,
+          "points": 8
+        },
+        "Issue labeled": {
+          "count": 4,
+          "points": 4
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-20",
+          "count": 2,
+          "points": 3
+        },
+        {
+          "date": "2026-12-18",
+          "count": 2,
+          "points": 3
+        },
+        {
+          "date": "2026-12-15",
+          "count": 1,
+          "points": 2
+        },
+        {
+          "date": "2026-12-10",
+          "count": 3,
+          "points": 4
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-20T13:48:40Z",
+          "title": "🐞 Bug - Title v1 Undo/Redo history is lost after failed project import",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1703",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-20T13:48:42Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-18T15:31:22Z",
+          "title": "🐞 Bug - Title Overlapping output pins and incorrect output bit-width handling in Verilog Divider (v1)",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1693",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-18T15:31:23Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-15T16:13:35Z",
+          "title": "Code Quality- Duplicate Method Declaration",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1683",
+          "points": 2
+        },
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-10T14:17:04Z",
+          "title": "🐞 Bug - Title Issue in the visibility of Timing Diagram toolbar controls on small screens.",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1646",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-10T14:17:06Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-10T14:17:05Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
+        }
+      ]
+    },
+    {
       "username": "givemehat",
       "name": null,
       "avatar_url": "https://avatars.githubusercontent.com/u/126698576?v=4",
@@ -85987,84 +86179,6 @@
           "title": "Update brewfile node 24",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/6413",
           "points": 2
-        }
-      ]
-    },
-    {
-      "username": "riyarathi2211",
-      "name": null,
-      "avatar_url": "https://avatars.githubusercontent.com/u/196675857?v=4",
-      "role": "Contributor",
-      "total_points": 9,
-      "activity_breakdown": {
-        "Issue opened": {
-          "count": 3,
-          "points": 6
-        },
-        "Issue labeled": {
-          "count": 3,
-          "points": 3
-        }
-      },
-      "daily_activity": [
-        {
-          "date": "2026-12-18",
-          "count": 2,
-          "points": 3
-        },
-        {
-          "date": "2026-12-15",
-          "count": 1,
-          "points": 2
-        },
-        {
-          "date": "2026-12-10",
-          "count": 3,
-          "points": 4
-        }
-      ],
-      "raw_activities": [
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-18T15:31:22Z",
-          "title": "🐞 Bug - Title Overlapping output pins and incorrect output bit-width handling in Verilog Divider (v1)",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1693",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-18T15:31:23Z",
-          "title": "Labeled issue in cv-frontend-vue",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-15T16:13:35Z",
-          "title": "Code Quality- Duplicate Method Declaration",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1683",
-          "points": 2
-        },
-        {
-          "type": "Issue opened",
-          "occured_at": "2026-12-10T14:17:04Z",
-          "title": "🐞 Bug - Title Issue in the visibility of Timing Diagram toolbar controls on small screens.",
-          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1646",
-          "points": 2
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-10T14:17:06Z",
-          "title": "Labeled issue in cv-frontend-vue",
-          "link": null,
-          "points": 1
-        },
-        {
-          "type": "Issue labeled",
-          "occured_at": "2026-12-10T14:17:05Z",
-          "title": "Labeled issue in cv-frontend-vue",
-          "link": null,
-          "points": 1
         }
       ]
     },
@@ -90085,6 +90199,64 @@
           "title": "UX/Enhancement - Improve Project Name input - add maxlength and update label",
           "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/712",
           "points": 1
+        }
+      ]
+    },
+    {
+      "username": "hritikkumar07",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/193479388?v=4",
+      "role": "Contributor",
+      "total_points": 5,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 5
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-20",
+          "count": 1,
+          "points": 5
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-20T17:54:21Z",
+          "title": "fix(v1) - preserve undo/redo history on failed project import",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/pull/1704",
+          "points": 5
+        }
+      ]
+    },
+    {
+      "username": "sayali-lachake",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/296842199?v=4",
+      "role": "Contributor",
+      "total_points": 5,
+      "activity_breakdown": {
+        "PR opened": {
+          "count": 1,
+          "points": 5
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-20",
+          "count": 1,
+          "points": 5
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "PR opened",
+          "occured_at": "2026-12-20T11:20:23Z",
+          "title": "Add the missing docs for circuit elements (#422)",
+          "link": "https://github.com/CircuitVerse/CircuitVerseDocs/pull/550",
+          "points": 5
         }
       ]
     },
@@ -94468,6 +94640,46 @@
           "title": "Review on PR #5367",
           "link": "https://github.com/CircuitVerse/CircuitVerse/pull/5367",
           "points": 4
+        }
+      ]
+    },
+    {
+      "username": "KartikManuja",
+      "name": null,
+      "avatar_url": "https://avatars.githubusercontent.com/u/192495323?v=4",
+      "role": "Contributor",
+      "total_points": 3,
+      "activity_breakdown": {
+        "Issue opened": {
+          "count": 1,
+          "points": 2
+        },
+        "Issue labeled": {
+          "count": 1,
+          "points": 1
+        }
+      },
+      "daily_activity": [
+        {
+          "date": "2026-12-20",
+          "count": 2,
+          "points": 3
+        }
+      ],
+      "raw_activities": [
+        {
+          "type": "Issue opened",
+          "occured_at": "2026-12-20T19:16:50Z",
+          "title": "🐞 Bug - Keyboard reset clears the box but Available and Ascii Output stay stuck",
+          "link": "https://github.com/CircuitVerse/cv-frontend-vue/issues/1705",
+          "points": 2
+        },
+        {
+          "type": "Issue labeled",
+          "occured_at": "2026-12-20T19:16:51Z",
+          "title": "Labeled issue in cv-frontend-vue",
+          "link": null,
+          "points": 1
         }
       ]
     },
